@@ -1,5 +1,5 @@
 
-# Simulation évolution de colonies de fourmis
+# Simulation : évolution de colonies de fourmis
 
 ## Présentation du client 
 
