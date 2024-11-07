@@ -46,10 +46,10 @@ Le produit est destiné à l'usage exclusif du Dr. Entomologia et elle sera la s
 
 
 ## demande fonctionnelles
-* Les Fourmis doivent avoir différents rôles et il faut pouvoir gérer les interaction les unes avec les autres 
-* Les fourmis devront communiqués par phéromones
+* Les Fourmis doivent avoir différents rôles et il faut pouvoir gérer les interaction les unes avec les autres(ex : si 2 fourmis de colonies différentes se rencontres y a-t-il un combat ou pas?)
+* Les fourmis devront communiqués des infos comme la trace a suivre pour atteindre la nourriture ou si un stock de nourriture est épuisé par phéromones
 * Les fourmis devront rechercher et collecter de la nourriture 
-* Les fourmis devront réagir aux menaces
+* Les fourmis devront réagir aux menaces telles que d'autres fourmis ou une araignée
 * La simulation devra geré les nids et leur evolution
 * La simulation devra être une visualisation simple mais claire
 
@@ -68,5 +68,6 @@ Le projet devra être fournis sous un délai de 8 semaines
 
 ## MVP
 Le premier jet viable consistera en un prototype d’une fourmis pouvant suivre et laisser une trace de phéromone et trouver sa nourriture
+Le MVP sera affiché via une interface graphique
 
 PS: conversation avec le client : https://chatgpt.com/share/670fa7c7-0c4c-8012-9a4a-c84a6716357e
