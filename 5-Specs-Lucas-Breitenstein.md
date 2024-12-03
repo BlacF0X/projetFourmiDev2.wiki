@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/71ada628-dc23-42be-9b3a-5715641fc18b)
 
-Lien vers la classe => https://github.com/BlacF0X/projetFourmiDev2/blob/lucas/scripts/classes/reine.py
+Lien vers la classe "Reine" => https://github.com/BlacF0X/projetFourmiDev2/blob/lucas/scripts/classes/reine.py
 
 
 ## Spec 2, 3, 4 et 5 (class : Colonie)
@@ -28,3 +28,4 @@ Lien vers la classe => https://github.com/BlacF0X/projetFourmiDev2/blob/lucas/sc
 
 ![image](https://github.com/user-attachments/assets/07f5f385-0731-4add-b06c-f5bf4af80dae)
 
+Lien vers la classe "Colonie" => https://github.com/BlacF0X/projetFourmiDev2/blob/lucas/scripts/classes/colonies.py
