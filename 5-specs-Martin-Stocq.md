@@ -42,3 +42,34 @@
         self.pos_nourriture = []
         self.pos_enemy = []
         self.larve_max = 50
+2)
+
+        def __init__(self, speed, life, ratio, force, tm_to_spawn=100, reine=False):
+        """
+        Initialise une instance de la classe.
+
+        Préconditions:
+            speed (int ou float) doit être > 0.
+            life (int ou float) doit être >= 0.
+            ratio (float) doit être >= 0.
+            force (int ou float) doit être >= 0.
+            tm_to_spawn` (int) doit être >= 0.
+            reine` (bool) est un indicateur optionnel (True pour une reine, False pour une ouvrière).
+
+        Postconditions:
+            self.time_to_spawn est initialisé avec la valeur de `tm_to_spawn`.
+            self.role est 'reine' si `reine` est True, sinon 'ouvriere'.
+            self.speed est initialisé avec la valeur de `speed`.
+            self.life est initialisé avec la valeur de `life`.
+            self.ratio est initialisé avec la valeur de `ratio`.
+            self.force est initialisé avec la valeur de `force`.
+        """
+        self.time_to_spawn = tm_to_spawn
+        if reine:
+            self.role = 'reine'
+        else:
+            self.role = 'ouvriere'
+        self.speed = speed
+        self.life = life
+        self.ratio = ratio
+        self.force = force
