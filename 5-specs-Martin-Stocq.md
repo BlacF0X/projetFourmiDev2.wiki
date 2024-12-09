@@ -76,7 +76,6 @@
 
 3) 
 
-   
    def __init__(self, quantite=3000):
     """
     Initialise une instance de la classe Nourriture.
