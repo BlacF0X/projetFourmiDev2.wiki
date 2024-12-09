@@ -1,5 +1,6 @@
 1 )
-    def __init__(self, reine: Reine, nbr_ants=0, position=(750, 400), numero=0):
+    
+      def __init__(self, reine: Reine, nbr_ants=0, position=(750, 400), numero=0):
         """
         Initialise une instance de la classe.
 
