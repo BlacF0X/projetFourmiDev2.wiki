@@ -92,3 +92,33 @@
     self.quantite_nourriture = quantite
     self.position = (random.randint(0, 1500), random.randint(0, 700))
 
+4)
+
+
+     def __init__(self, speed=2.0, vie=100.0, rep_rate=0.7, ratio_besoin=0.1, force=22.0):
+    """
+    Initialise une instance de la classe.
+
+    Préconditions:
+        - `speed` (float) doit être > 0.
+        - `vie` (float) doit être >= 0.
+        - `rep_rate` (float) doit être dans l'intervalle [0, 1], représentant un taux de reproduction valide.
+        - `ratio_besoin` (float) doit être >= 0.
+        - `force` (float) doit être >= 0.
+
+    Postconditions:
+        - `self.life` est initialisé avec la valeur de `vie`.
+        - `self.reproduction_rate` est initialisé avec la valeur de `rep_rate`.
+        - `self.speed` est initialisé avec la valeur de `speed`.
+        - `self.gene_change_chance` est initialisé à 0.1 (constante).
+        - `self.ratio` est initialisé avec la valeur de `ratio_besoin`.
+        - `self.besoin_nourriture` est calculé comme `speed * ratio_besoin`.
+        - `self.force` est initialisé avec la valeur de `force`.
+    """
+    self.life = vie
+    self.reproduction_rate = rep_rate
+    self.speed = speed
+    self.gene_change_chance = 0.1
+    self.ratio = ratio_besoin
+    self.besoin_nourriture = speed * ratio_besoin
+    self.force = force
