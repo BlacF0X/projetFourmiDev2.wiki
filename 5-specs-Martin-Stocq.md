@@ -122,3 +122,18 @@
     self.ratio = ratio_besoin
     self.besoin_nourriture = speed * ratio_besoin
     self.force = force
+5)
+
+      def remove_nourriture(self, quant):
+    """
+    Retire une quantité de nourriture.
+
+    Préconditions:
+        - `quant` (int ou float) doit être > 0.
+        - `quant` doit être <= `self.quantite_nourriture`.
+
+    Postconditions:
+        - `self.quantite_nourriture` est diminué de la valeur de `quant`.
+        - Si `quant` est égal à `self.quantite_nourriture`, la quantité restante est 0.
+    """
+        self.quantite_nourriture -= quant
