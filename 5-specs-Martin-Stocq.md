@@ -73,3 +73,22 @@
         self.life = life
         self.ratio = ratio
         self.force = force
+
+3) 
+
+   def __init__(self, quantite=3000):
+    """
+    Initialise une instance de la classe Nourriture.
+
+    Préconditions:
+        - `quantite` (int ou float) doit être >= 0.
+
+    Postconditions:
+        - `self.quantite_nourriture` est initialisé avec la valeur de `quantite`.
+        - `self.position` est un tuple contenant deux entiers générés aléatoirement:
+            - Le premier entier est dans l'intervalle [0, 1500].
+            - Le deuxième entier est dans l'intervalle [0, 700].
+    """
+    self.quantite_nourriture = quantite
+    self.position = (random.randint(0, 1500), random.randint(0, 700))
+
