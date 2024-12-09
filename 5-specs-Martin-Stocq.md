@@ -134,6 +134,6 @@
 
     Postconditions:
         - `self.quantite_nourriture` est diminué de la valeur de `quant`.
-        - Si `quant` est égal à `self.quantite_nourriture`, la quantité restante est 0.
+       
     """
         self.quantite_nourriture -= quant
