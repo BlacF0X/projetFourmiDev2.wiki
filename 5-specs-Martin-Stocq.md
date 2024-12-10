@@ -18,7 +18,6 @@
              self.__larves` est initialisé à 0.
              self.reine est associé à l'instance passée en argument.
              self.radius est initialisé à 10.
-             self.fourmis contient `nbr_ants` instances de la classe `Ouvriere`, initialisées avec les attributs de `reine`.
              self.angry est initialisé à `False`.
              self.larves est une liste vide.
              self.pos_nourriture est une liste vide.
@@ -102,7 +101,7 @@
     Préconditions:
         - `speed` (float) doit être > 0.
         - `vie` (float) doit être >= 0.
-        - `rep_rate` (float) doit être dans l'intervalle [0, 1], représentant un taux de reproduction valide.
+        - `rep_rate` (float) doit être dans l'intervalle [0, 1], il montre un taux de reproduction valide.
         - `ratio_besoin` (float) doit être >= 0.
         - `force` (float) doit être >= 0.
 
