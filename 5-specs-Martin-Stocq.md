@@ -54,7 +54,7 @@
             ratio (float) doit être >= 0.
             force (int ou float) doit être >= 0.
             tm_to_spawn` (int) doit être >= 0.
-            reine` (bool) est un indicateur optionnel (True pour une reine, False pour une ouvrière).
+           
 
         Postconditions:
             self.time_to_spawn est initialisé avec la valeur de `tm_to_spawn`.
