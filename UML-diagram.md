@@ -1,2 +1,1 @@
-
-![fourmis_test drawio](https://github.com/user-attachments/assets/cb9c73bf-801b-44aa-95bb-df2c128ea3cc)
+![fourmis drawio](https://github.com/user-attachments/assets/50d778e1-940d-479d-ada1-8ec1dc13aace)
