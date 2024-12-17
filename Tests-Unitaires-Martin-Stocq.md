@@ -1,9 +1,10 @@
 
- import unittest
  
- import random
+    import unittest
  
- from scripts.classes.reine import Reine
+    import random
+ 
+    from scripts.classes.reine import Reine
 
  class TestReine(unittest.TestCase):
     def setUp(self):
@@ -40,5 +41,5 @@
         expected = "vie : 100.0 || speed : 2.0 || reproduction_rate : 0.7 || ratio : 0.1"
         self.assertEqual(result, expected)
 
-if __name__ == '__main__':
-    unittest.main()
+    if __name__ == '__main__':
+       unittest.main()
