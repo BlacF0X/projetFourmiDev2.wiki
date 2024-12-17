@@ -8,4 +8,4 @@
 
 ## Bilan
 
-Ces tests prouvent que bien que la classe _Ouvrière _et _Larve _fonctionnent bien.
+Ces tests prouvent que bien que la classe _Ouvrière _et _Larve _fonctionnent bien. Mon travail s'est plutôt bien passé, j'ai du faire 2/3 modifs sur le code car c'était pas fonctionnel directement. Mais tout est bon.
