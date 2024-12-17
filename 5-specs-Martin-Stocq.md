@@ -1,4 +1,4 @@
-1 )
+##  Spec 1 (class : Colonie ) 
     
       def __init__(self, reine: Reine, nbr_ants=0, position=(750, 400), numero=0):
         """
@@ -41,6 +41,9 @@
         self.pos_nourriture = []
         self.pos_enemy = []
         self.larve_max = 50
+
+liens vers la classe Colonie : 
+
 2)
 
         def __init__(self, speed, life, ratio, force, tm_to_spawn=100, reine=False):
