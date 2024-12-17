@@ -50,3 +50,7 @@ if __name__ == '__main__':
 
 ![Capture d'écran 2024-12-17 113201](https://github.com/user-attachments/assets/86056716-2af0-4c7d-a0c7-697aee390467)
 
+### Bilan
+
+Les tests ont permis de valider que la classe Reine fonctionne correctement, en couvrant des aspects essentiels tels que l'initialisation et la création de nouvelles reines. Quelques problèmes d'exécution liés aux chemins ont été rencontrés au début, mais une fois résolus, les tests ont réussi. Cela a renforcé la confiance dans la solidité du code, avec une couverture adéquate des méthodes principales.
+
