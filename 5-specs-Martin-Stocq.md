@@ -42,9 +42,9 @@
         self.pos_enemy = []
         self.larve_max = 50
 
-liens vers la classe Colonie : 
+liens vers la classe Colonie : https://github.com/BlacF0X/projetFourmiDev2/tree/coco/scripts/classes
 
-2)
+##  Spec 2 (class : Larve ) 
 
         def __init__(self, speed, life, ratio, force, tm_to_spawn=100, reine=False):
         """
@@ -76,7 +76,9 @@ liens vers la classe Colonie :
         self.ratio = ratio
         self.force = force
 
-3) 
+liens vers la classe Larves : https://github.com/BlacF0X/projetFourmiDev2/blob/coco/scripts/classes/larve.py
+
+##  Spec 3 (class : nourriture ) 
 
       def __init__(self, quantite=3000):
       """
@@ -94,8 +96,9 @@ liens vers la classe Colonie :
     self.quantite_nourriture = quantite
     self.position = (random.randint(0, 1500), random.randint(0, 700))
 
-4)
+liens vers la classe nourriture : https://github.com/BlacF0X/projetFourmiDev2/blob/coco/scripts/classes/nourriture.py
 
+##  Spec 4 (class : Reine ) 
 
      def __init__(self, speed=2.0, vie=100.0, rep_rate=0.7, ratio_besoin=0.1, force=22.0):
     """
@@ -124,7 +127,10 @@ liens vers la classe Colonie :
     self.ratio = ratio_besoin
     self.besoin_nourriture = speed * ratio_besoin
     self.force = force
-5)
+
+liens vers la classe Reine : https://github.com/BlacF0X/projetFourmiDev2/blob/coco/scripts/classes/reine.py
+
+##  Spec 5 (class : nourriture ) 
 
       def remove_nourriture(self, quant):
     """
@@ -139,3 +145,6 @@ liens vers la classe Colonie :
        
     """
         self.quantite_nourriture -= quant
+
+liens vers la classe nourriture : https://github.com/BlacF0X/projetFourmiDev2/blob/coco/scripts/classes/nourriture.py
+
