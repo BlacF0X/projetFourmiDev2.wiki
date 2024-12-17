@@ -1,4 +1,4 @@
-### Tests Unités de la Classe Reine
+### Tests Unitaires de la Classe Reine
 
 ```python
 import unittest
