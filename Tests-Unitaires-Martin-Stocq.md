@@ -1,8 +1,8 @@
-import unittest
-import random
-from scripts.classes.reine import Reine
+   import unittest
+   import random
+   from scripts.classes.reine import Reine
 
-class TestReine(unittest.TestCase):
+   class TestReine(unittest.TestCase):
     def setUp(self):
         self.reine = Reine(speed=2.0, vie=100.0, rep_rate=0.7, ratio_besoin=0.1, force=22.0)
         random.seed(42)
