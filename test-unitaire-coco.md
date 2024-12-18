@@ -8,7 +8,9 @@
 
 ## bilan
 
-Le fichier de test couvre la classe Colonie et permet de démontrer que la classe Colonie fonctionne de manière correcte
+Le fichier de test couvre la classe Colonie et permet de démontrer que la classe Colonie fonctionne de manière correcte.
+
+La raison pour laquelle le code coverage n'est pas complet est du à la présence de nombreuse fonctions qui nécéssites de faire tourner la simulation entièrement pour pouvoir les tester, ce qui enlève le concept de test unitaire.
 
 ## tableau
 
