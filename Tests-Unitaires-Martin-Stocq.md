@@ -58,3 +58,15 @@ liens vers la classe Reine : https://github.com/BlacF0X/projetFourmiDev2/blob/co
 
 Les tests ont permis de valider que la classe Reine fonctionne correctement, en couvrant des aspects essentiels tels que l'initialisation et la création de nouvelles reines. Quelques problèmes d'exécution liés aux chemins ont été rencontrés au début, mais une fois résolus, les tests ont réussi. Cela a renforcé la confiance dans la solidité du code, avec une couverture adéquate des méthodes principales.
 
+### Fichier
+
+<html>
+<body>
+<!--StartFragment-->
+test_initialisation | speed, life, etc. | Valeurs nominales (speed=2.0, life=100) | Les attributs sont correctement initialisés.
+-- | -- | -- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
